@@ -1,1 +1,0 @@
-En esta página de la Wiki guardaremos la documentación.
